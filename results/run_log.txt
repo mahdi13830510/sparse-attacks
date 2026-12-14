@@ -1,0 +1,658 @@
+
+$ /usr/bin/python3 main.py --mode train --epochs 40 --workers 4 --data-root data --threads 4
+{'epoch': 1, 'lr_start': 0.00028490028490028494, 'train_loss': 1.5159728564428128, 'val_loss': 1.394855419921875, 'val_acc': 0.5254, 'test_loss': 1.3733479736328125, 'test_acc': 0.5338, 'grad_norm': 3.528389995933598, 'seconds': 55.896979570388794}
+{'epoch': 2, 'lr_start': 0.1, 'train_loss': 0.9342002211472927, 'val_loss': 0.8751862731933594, 'val_acc': 0.707, 'test_loss': 0.8728100738525391, 'test_acc': 0.7102, 'grad_norm': 1.4950190215368895, 'seconds': 55.829448223114014}
+{'epoch': 3, 'lr_start': 0.09983786540671058, 'train_loss': 0.7118742022758875, 'val_loss': 0.72042763671875, 'val_acc': 0.7646, 'test_loss': 0.7407832580566406, 'test_acc': 0.756, 'grad_norm': 1.2785964704986312, 'seconds': 59.756622314453125}
+{'epoch': 4, 'lr_start': 0.09935251313189568, 'train_loss': 0.611280407406326, 'val_loss': 0.656706103515625, 'val_acc': 0.779, 'test_loss': 0.6402164093017578, 'test_acc': 0.782, 'grad_norm': 1.2162736795227072, 'seconds': 58.14288926124573}
+{'epoch': 5, 'lr_start': 0.09854709087130266, 'train_loss': 0.549663974094255, 'val_loss': 0.7516486145019531, 'val_acc': 0.7546, 'test_loss': 0.7480195861816407, 'test_acc': 0.7534, 'grad_norm': 1.2083764451521415, 'seconds': 59.03755283355713}
+{'epoch': 6, 'lr_start': 0.09742682209735737, 'train_loss': 0.5023072580156842, 'val_loss': 0.5669735321044922, 'val_acc': 0.8008, 'test_loss': 0.5698375366210937, 'test_acc': 0.804, 'grad_norm': 1.2156111834056018, 'seconds': 58.3758487701416}
+{'epoch': 7, 'lr_start': 0.09599897218294134, 'train_loss': 0.47210997410988875, 'val_loss': 0.547500439453125, 'val_acc': 0.8174, 'test_loss': 0.5523784545898438, 'test_acc': 0.8146, 'grad_norm': 1.2426826925019594, 'seconds': 58.695547103881836}
+{'epoch': 8, 'lr_start': 0.09427280128266063, 'train_loss': 0.4488743859478551, 'val_loss': 0.6277293701171875, 'val_acc': 0.7976, 'test_loss': 0.6221092315673828, 'test_acc': 0.8003, 'grad_norm': 1.2594649835869118, 'seconds': 59.082627296447754}
+{'epoch': 9, 'lr_start': 0.09225950427718996, 'train_loss': 0.41994925492849106, 'val_loss': 0.47738016662597654, 'val_acc': 0.8384, 'test_loss': 0.4982476531982422, 'test_acc': 0.8326, 'grad_norm': 1.2972749992992803, 'seconds': 58.18659687042236}
+{'epoch': 10, 'lr_start': 0.08997213817017533, 'train_loss': 0.40911740208962705, 'val_loss': 1.0031872985839845, 'val_acc': 0.7166, 'test_loss': 0.972163037109375, 'test_acc': 0.7182, 'grad_norm': 1.3184753461101455, 'seconds': 58.993775844573975}
+{'epoch': 11, 'lr_start': 0.08742553740855537, 'train_loss': 0.3862796290817424, 'val_loss': 0.7498678161621094, 'val_acc': 0.763, 'test_loss': 0.7476865692138672, 'test_acc': 0.762, 'grad_norm': 1.3406192651841036, 'seconds': 59.33480715751648}
+{'epoch': 12, 'lr_start': 0.08463621767548035, 'train_loss': 0.3732442984893451, 'val_loss': 0.5153257995605469, 'val_acc': 0.8294, 'test_loss': 0.5229329360961914, 'test_acc': 0.8248, 'grad_norm': 1.354668428925028, 'seconds': 58.44537162780762}
+{'epoch': 13, 'lr_start': 0.08162226877976912, 'train_loss': 0.3605284330427137, 'val_loss': 0.46564798278808595, 'val_acc': 0.845, 'test_loss': 0.4532096939086914, 'test_acc': 0.8464, 'grad_norm': 1.399698418599588, 'seconds': 57.966856718063354}
+{'epoch': 14, 'lr_start': 0.078403237336558, 'train_loss': 0.3489246895255526, 'val_loss': 0.5698784515380859, 'val_acc': 0.8272, 'test_loss': 0.581452018737793, 'test_acc': 0.82, 'grad_norm': 1.4233737051317155, 'seconds': 58.4505569934845}
+{'epoch': 15, 'lr_start': 0.0750000000000001, 'train_loss': 0.33113319929848367, 'val_loss': 0.5735236511230469, 'val_acc': 0.815, 'test_loss': 0.5523280426025391, 'test_acc': 0.8089, 'grad_norm': 1.4396869003602921, 'seconds': 58.53349471092224}
+{'epoch': 16, 'lr_start': 0.07143462807015279, 'train_loss': 0.31697941161798276, 'val_loss': 0.489464208984375, 'val_acc': 0.8404, 'test_loss': 0.48849044494628907, 'test_acc': 0.8335, 'grad_norm': 1.4603583739693689, 'seconds': 58.70661950111389}
+{'epoch': 17, 'lr_start': 0.06773024435212693, 'train_loss': 0.30000572573085793, 'val_loss': 0.3695326232910156, 'val_acc': 0.8748, 'test_loss': 0.3809130813598633, 'test_acc': 0.8672, 'grad_norm': 1.4898625520559459, 'seconds': 58.86587452888489}
+{'epoch': 18, 'lr_start': 0.06391087319582275, 'train_loss': 0.2841886125738465, 'val_loss': 0.3559114624023437, 'val_acc': 0.8824, 'test_loss': 0.35474795684814453, 'test_acc': 0.884, 'grad_norm': 1.503382107640943, 'seconds': 59.02189302444458}
+{'epoch': 19, 'lr_start': 0.06000128468880242, 'train_loss': 0.27442380221311186, 'val_loss': 0.3690778350830078, 'val_acc': 0.881, 'test_loss': 0.3686555633544922, 'test_acc': 0.8783, 'grad_norm': 1.5478813812943266, 'seconds': 58.772223472595215}
+{'epoch': 20, 'lr_start': 0.056026834012766286, 'train_loss': 0.25515658900863425, 'val_loss': 0.48683421630859375, 'val_acc': 0.8446, 'test_loss': 0.48248726806640624, 'test_acc': 0.8472, 'grad_norm': 1.5519282505383178, 'seconds': 58.306395053863525}
+{'epoch': 21, 'lr_start': 0.05201329700547093, 'train_loss': 0.24326685833030956, 'val_loss': 0.43814300537109374, 'val_acc': 0.8622, 'test_loss': 0.43400287933349607, 'test_acc': 0.8572, 'grad_norm': 1.585452494967697, 'seconds': 58.37653565406799}
+{'epoch': 22, 'lr_start': 0.047986702994529416, 'train_loss': 0.22800076856912033, 'val_loss': 0.4026627471923828, 'val_acc': 0.8684, 'test_loss': 0.38317751922607424, 'test_acc': 0.8751, 'grad_norm': 1.6146505177870096, 'seconds': 58.46842837333679}
+{'epoch': 23, 'lr_start': 0.04397316598723404, 'train_loss': 0.2085312614243934, 'val_loss': 0.35609776306152346, 'val_acc': 0.8844, 'test_loss': 0.35072465362548827, 'test_acc': 0.8836, 'grad_norm': 1.627437226792686, 'seconds': 58.961180210113525}
+{'epoch': 24, 'lr_start': 0.03999871531119791, 'train_loss': 0.1923715848783482, 'val_loss': 0.4627545562744141, 'val_acc': 0.8566, 'test_loss': 0.4437387466430664, 'test_acc': 0.8637, 'grad_norm': 1.6719138443979442, 'seconds': 59.02941107749939}
+{'epoch': 25, 'lr_start': 0.03608912680417753, 'train_loss': 0.17683200996655685, 'val_loss': 0.3524419952392578, 'val_acc': 0.89, 'test_loss': 0.33751930389404294, 'test_acc': 0.8931, 'grad_norm': 1.703152805312067, 'seconds': 58.349817752838135}
+{'epoch': 26, 'lr_start': 0.03226975564787339, 'train_loss': 0.1614219842430873, 'val_loss': 0.3057627288818359, 'val_acc': 0.903, 'test_loss': 0.30705592346191407, 'test_acc': 0.9025, 'grad_norm': 1.7450327844361635, 'seconds': 58.25881910324097}
+{'epoch': 27, 'lr_start': 0.028565371929847413, 'train_loss': 0.13755908804783795, 'val_loss': 0.33108006591796874, 'val_acc': 0.9002, 'test_loss': 0.32021834869384763, 'test_acc': 0.8978, 'grad_norm': 1.7344158099927114, 'seconds': 58.49672532081604}
+{'epoch': 28, 'lr_start': 0.025000000000000116, 'train_loss': 0.12280450603179104, 'val_loss': 0.2739634338378906, 'val_acc': 0.9158, 'test_loss': 0.2591224021911621, 'test_acc': 0.9196, 'grad_norm': 1.7482522860211864, 'seconds': 58.44926619529724}
+{'epoch': 29, 'lr_start': 0.02159676266344232, 'train_loss': 0.09870709750557217, 'val_loss': 0.3004463272094727, 'val_acc': 0.9118, 'test_loss': 0.2678224983215332, 'test_acc': 0.9169, 'grad_norm': 1.702778448236634, 'seconds': 57.97888922691345}
+{'epoch': 30, 'lr_start': 0.01837773122023122, 'train_loss': 0.07825093647396122, 'val_loss': 0.26938538665771483, 'val_acc': 0.922, 'test_loss': 0.2620193794250488, 'test_acc': 0.9245, 'grad_norm': 1.6351158072126557, 'seconds': 58.92475509643555}
+{'epoch': 31, 'lr_start': 0.015363782324520101, 'train_loss': 0.06846094505325427, 'val_loss': 0.28290639038085935, 'val_acc': 0.9152, 'test_loss': 0.2693314765930176, 'test_acc': 0.92, 'grad_norm': 1.6864070205437152, 'seconds': 58.96218466758728}
+{'epoch': 32, 'lr_start': 0.012574462591445004, 'train_loss': 0.05265831351917014, 'val_loss': 0.2678357467651367, 'val_acc': 0.924, 'test_loss': 0.2594802520751953, 'test_acc': 0.9236, 'grad_norm': 1.5545978500292852, 'seconds': 58.19526767730713}
+{'epoch': 33, 'lr_start': 0.01002786182982498, 'train_loss': 0.03392845887340542, 'val_loss': 0.2634926956176758, 'val_acc': 0.9286, 'test_loss': 0.24570293197631837, 'test_acc': 0.9305, 'grad_norm': 1.3036651683498992, 'seconds': 58.36610174179077}
+{'epoch': 34, 'lr_start': 0.0077404957228103, 'train_loss': 0.02592414968243755, 'val_loss': 0.24702446899414063, 'val_acc': 0.9314, 'test_loss': 0.23809726638793946, 'test_acc': 0.9347, 'grad_norm': 1.1854317412841693, 'seconds': 58.718576431274414}
+{'epoch': 35, 'lr_start': 0.005727198717339525, 'train_loss': 0.01857838057116884, 'val_loss': 0.23930249328613282, 'val_acc': 0.9354, 'test_loss': 0.22046745529174805, 'test_acc': 0.9386, 'grad_norm': 1.0033466369338184, 'seconds': 58.47239565849304}
+{'epoch': 36, 'lr_start': 0.004001027817058797, 'train_loss': 0.015033650024597695, 'val_loss': 0.24638394622802734, 'val_acc': 0.9348, 'test_loss': 0.22679738388061524, 'test_acc': 0.9372, 'grad_norm': 0.8940361560855665, 'seconds': 58.278093099594116}
+{'epoch': 37, 'lr_start': 0.002573177902642728, 'train_loss': 0.011998354152847942, 'val_loss': 0.2362597427368164, 'val_acc': 0.9384, 'test_loss': 0.22353638000488282, 'test_acc': 0.9379, 'grad_norm': 0.7737978400710301, 'seconds': 58.282772064208984}
+{'epoch': 38, 'lr_start': 0.0014529091286974067, 'train_loss': 0.010589508670766936, 'val_loss': 0.23996264190673827, 'val_acc': 0.9382, 'test_loss': 0.22105210189819335, 'test_acc': 0.9382, 'grad_norm': 0.7188128944263499, 'seconds': 58.71498346328735}
+{'epoch': 39, 'lr_start': 0.0006474868681043589, 'train_loss': 0.010170210648707493, 'val_loss': 0.23715687713623046, 'val_acc': 0.9388, 'test_loss': 0.21983042068481445, 'test_acc': 0.9383, 'grad_norm': 0.6901025358810384, 'seconds': 58.44438099861145}
+{'epoch': 40, 'lr_start': 0.00016213459328950412, 'train_loss': 0.009466981041998711, 'val_loss': 0.23923614196777343, 'val_acc': 0.9388, 'test_loss': 0.22107917404174804, 'test_acc': 0.9385, 'grad_norm': 0.6527135291075774, 'seconds': 58.107223987579346}
+test loss 0.2198  test accuracy 93.83%
+
+$ /usr/bin/python3 main.py --mode test --data-root data --threads 4
+test loss 0.2198  test accuracy 93.83%
+
+$ /usr/bin/python3 main.py --mode curves --data-root data --threads 4
+
+$ /usr/bin/python3 main.py --mode attack --attack-split val --n-images 500 --attack-batch 500 --results-dir results/tuning --steps 50 --attack gradcam --goal untargeted --cam-layer layer2 --data-root data --threads 4
+gradcam_untargeted_rho25_layer2: 500/500 done, running ASR 0.262
+{'name': 'gradcam_untargeted_rho25_layer2', 'split': 'val', 'attack': 'gradcam', 'goal': 'untargeted', 'rho': 0.25, 'k': 256, 'init': None, 'targeted_cam': 'true', 'cam_layer': 'layer2', 'eps': 0.00784313725490196, 'steps': 50, 'mask_steps': 0, 'grad_budget': 50, 'n': 500, 'asr': 0.2619999945163727, 'n_success': 131, 'clean_acc': 0.9388, 'seconds': 24.712913274765015}
+
+$ /usr/bin/python3 main.py --mode attack --attack-split val --n-images 500 --attack-batch 500 --results-dir results/tuning --steps 50 --attack gradcam --goal untargeted --cam-layer layer3 --data-root data --threads 4
+gradcam_untargeted_rho25_layer3: 500/500 done, running ASR 0.364
+{'name': 'gradcam_untargeted_rho25_layer3', 'split': 'val', 'attack': 'gradcam', 'goal': 'untargeted', 'rho': 0.25, 'k': 256, 'init': None, 'targeted_cam': 'true', 'cam_layer': 'layer3', 'eps': 0.00784313725490196, 'steps': 50, 'mask_steps': 0, 'grad_budget': 50, 'n': 500, 'asr': 0.36399999260902405, 'n_success': 182, 'clean_acc': 0.9388, 'seconds': 24.530290603637695}
+
+$ /usr/bin/python3 main.py --mode attack --attack-split val --n-images 500 --attack-batch 500 --results-dir results/tuning --steps 50 --attack gradcam --goal untargeted --cam-layer layer4 --data-root data --threads 4
+gradcam_untargeted_rho25: 500/500 done, running ASR 0.520
+{'name': 'gradcam_untargeted_rho25', 'split': 'val', 'attack': 'gradcam', 'goal': 'untargeted', 'rho': 0.25, 'k': 256, 'init': None, 'targeted_cam': 'true', 'cam_layer': 'layer4', 'eps': 0.00784313725490196, 'steps': 50, 'mask_steps': 0, 'grad_budget': 50, 'n': 500, 'asr': 0.5199999809265137, 'n_success': 260, 'clean_acc': 0.9388, 'seconds': 23.60816264152527}
+
+$ /usr/bin/python3 main.py --mode attack --attack-split val --n-images 500 --attack-batch 500 --results-dir results/tuning --steps 50 --attack random --goal untargeted --data-root data --threads 4
+random_untargeted_rho25: 500/500 done, running ASR 0.248
+{'name': 'random_untargeted_rho25', 'split': 'val', 'attack': 'random', 'goal': 'untargeted', 'rho': 0.25, 'k': 256, 'init': None, 'targeted_cam': 'true', 'cam_layer': 'layer4', 'eps': 0.00784313725490196, 'steps': 50, 'mask_steps': 0, 'grad_budget': 50, 'n': 500, 'asr': 0.24799999594688416, 'n_success': 124, 'clean_acc': 0.9388, 'seconds': 24.316855669021606}
+
+$ /usr/bin/python3 main.py --mode attack --attack-split val --n-images 500 --attack-batch 500 --results-dir results/tuning --steps 50 --attack gradcam --goal targeted --rho 0.25 --targeted-cam true --data-root data --threads 4
+gradcam_targeted_rho25_cam-true: 500/500 done, running ASR 0.222
+{'name': 'gradcam_targeted_rho25_cam-true', 'split': 'val', 'attack': 'gradcam', 'goal': 'targeted', 'rho': 0.25, 'k': 256, 'init': None, 'targeted_cam': 'true', 'cam_layer': 'layer4', 'eps': 0.00784313725490196, 'steps': 50, 'mask_steps': 0, 'grad_budget': 50, 'n': 500, 'asr': 0.22200000286102295, 'n_success': 111, 'clean_acc': 0.9388, 'seconds': 24.335765600204468}
+
+$ /usr/bin/python3 main.py --mode attack --attack-split val --n-images 500 --attack-batch 500 --results-dir results/tuning --steps 50 --attack gradcam --goal targeted --rho 0.5 --targeted-cam true --data-root data --threads 4
+gradcam_targeted_rho50_cam-true: 500/500 done, running ASR 0.562
+{'name': 'gradcam_targeted_rho50_cam-true', 'split': 'val', 'attack': 'gradcam', 'goal': 'targeted', 'rho': 0.5, 'k': 512, 'init': None, 'targeted_cam': 'true', 'cam_layer': 'layer4', 'eps': 0.00784313725490196, 'steps': 50, 'mask_steps': 0, 'grad_budget': 50, 'n': 500, 'asr': 0.5619999766349792, 'n_success': 281, 'clean_acc': 0.9388, 'seconds': 24.11417579650879}
+
+$ /usr/bin/python3 main.py --mode attack --attack-split val --n-images 500 --attack-batch 500 --results-dir results/tuning --steps 50 --attack gradcam --goal targeted --rho 0.25 --targeted-cam target --data-root data --threads 4
+gradcam_targeted_rho25_cam-target: 500/500 done, running ASR 0.100
+{'name': 'gradcam_targeted_rho25_cam-target', 'split': 'val', 'attack': 'gradcam', 'goal': 'targeted', 'rho': 0.25, 'k': 256, 'init': None, 'targeted_cam': 'target', 'cam_layer': 'layer4', 'eps': 0.00784313725490196, 'steps': 50, 'mask_steps': 0, 'grad_budget': 50, 'n': 500, 'asr': 0.10000000149011612, 'n_success': 50, 'clean_acc': 0.9388, 'seconds': 24.470402717590332}
+
+$ /usr/bin/python3 main.py --mode attack --attack-split val --n-images 500 --attack-batch 500 --results-dir results/tuning --steps 50 --attack gradcam --goal targeted --rho 0.5 --targeted-cam target --data-root data --threads 4
+gradcam_targeted_rho50_cam-target: 500/500 done, running ASR 0.294
+{'name': 'gradcam_targeted_rho50_cam-target', 'split': 'val', 'attack': 'gradcam', 'goal': 'targeted', 'rho': 0.5, 'k': 512, 'init': None, 'targeted_cam': 'target', 'cam_layer': 'layer4', 'eps': 0.00784313725490196, 'steps': 50, 'mask_steps': 0, 'grad_budget': 50, 'n': 500, 'asr': 0.2939999997615814, 'n_success': 147, 'clean_acc': 0.9388, 'seconds': 24.228167057037354}
+
+$ /usr/bin/python3 main.py --mode attack --attack-split val --n-images 500 --attack-batch 500 --results-dir results/tuning --steps 50 --attack gradcam --goal targeted --rho 0.25 --targeted-cam margin --data-root data --threads 4
+gradcam_targeted_rho25_cam-margin: 500/500 done, running ASR 0.042
+{'name': 'gradcam_targeted_rho25_cam-margin', 'split': 'val', 'attack': 'gradcam', 'goal': 'targeted', 'rho': 0.25, 'k': 256, 'init': None, 'targeted_cam': 'margin', 'cam_layer': 'layer4', 'eps': 0.00784313725490196, 'steps': 50, 'mask_steps': 0, 'grad_budget': 50, 'n': 500, 'asr': 0.041999999433755875, 'n_success': 21, 'clean_acc': 0.9388, 'seconds': 24.061928033828735}
+
+$ /usr/bin/python3 main.py --mode attack --attack-split val --n-images 500 --attack-batch 500 --results-dir results/tuning --steps 50 --attack gradcam --goal targeted --rho 0.5 --targeted-cam margin --data-root data --threads 4
+gradcam_targeted_rho50_cam-margin: 500/500 done, running ASR 0.174
+{'name': 'gradcam_targeted_rho50_cam-margin', 'split': 'val', 'attack': 'gradcam', 'goal': 'targeted', 'rho': 0.5, 'k': 512, 'init': None, 'targeted_cam': 'margin', 'cam_layer': 'layer4', 'eps': 0.00784313725490196, 'steps': 50, 'mask_steps': 0, 'grad_budget': 50, 'n': 500, 'asr': 0.17399999499320984, 'n_success': 87, 'clean_acc': 0.9388, 'seconds': 24.248679876327515}
+
+$ /usr/bin/python3 main.py --mode attack --n-images -1 --attack-batch 500 --cam-layer layer4 --targeted-cam true --attack gradcam --goal untargeted --rho 0.25 --steps 50 --data-root data --threads 4
+gradcam_untargeted_rho25: 500/9383 done, running ASR 0.536
+gradcam_untargeted_rho25: 1000/9383 done, running ASR 0.523
+gradcam_untargeted_rho25: 1500/9383 done, running ASR 0.508
+gradcam_untargeted_rho25: 2000/9383 done, running ASR 0.507
+gradcam_untargeted_rho25: 2500/9383 done, running ASR 0.507
+gradcam_untargeted_rho25: 3000/9383 done, running ASR 0.503
+gradcam_untargeted_rho25: 3500/9383 done, running ASR 0.503
+gradcam_untargeted_rho25: 4000/9383 done, running ASR 0.502
+gradcam_untargeted_rho25: 4500/9383 done, running ASR 0.500
+gradcam_untargeted_rho25: 5000/9383 done, running ASR 0.503
+gradcam_untargeted_rho25: 5500/9383 done, running ASR 0.503
+gradcam_untargeted_rho25: 6000/9383 done, running ASR 0.502
+gradcam_untargeted_rho25: 6500/9383 done, running ASR 0.505
+gradcam_untargeted_rho25: 7000/9383 done, running ASR 0.505
+gradcam_untargeted_rho25: 7500/9383 done, running ASR 0.503
+gradcam_untargeted_rho25: 8000/9383 done, running ASR 0.503
+gradcam_untargeted_rho25: 8500/9383 done, running ASR 0.504
+gradcam_untargeted_rho25: 9000/9383 done, running ASR 0.505
+gradcam_untargeted_rho25: 9383/9383 done, running ASR 0.505
+{'name': 'gradcam_untargeted_rho25', 'split': 'test', 'attack': 'gradcam', 'goal': 'untargeted', 'rho': 0.25, 'k': 256, 'init': None, 'targeted_cam': 'true', 'cam_layer': 'layer4', 'eps': 0.00784313725490196, 'steps': 50, 'mask_steps': 0, 'grad_budget': 50, 'n': 9383, 'asr': 0.5054886341094971, 'n_success': 4743, 'clean_acc': 0.9383, 'seconds': 443.02839946746826}
+
+$ /usr/bin/python3 main.py --mode attack --n-images -1 --attack-batch 500 --cam-layer layer4 --targeted-cam true --attack random --goal untargeted --rho 0.25 --steps 50 --data-root data --threads 4
+random_untargeted_rho25: 500/9383 done, running ASR 0.264
+random_untargeted_rho25: 1000/9383 done, running ASR 0.270
+random_untargeted_rho25: 1500/9383 done, running ASR 0.268
+random_untargeted_rho25: 2000/9383 done, running ASR 0.266
+random_untargeted_rho25: 2500/9383 done, running ASR 0.266
+random_untargeted_rho25: 3000/9383 done, running ASR 0.266
+random_untargeted_rho25: 3500/9383 done, running ASR 0.269
+random_untargeted_rho25: 4000/9383 done, running ASR 0.267
+random_untargeted_rho25: 4500/9383 done, running ASR 0.267
+random_untargeted_rho25: 5000/9383 done, running ASR 0.270
+random_untargeted_rho25: 5500/9383 done, running ASR 0.269
+random_untargeted_rho25: 6000/9383 done, running ASR 0.268
+random_untargeted_rho25: 6500/9383 done, running ASR 0.270
+random_untargeted_rho25: 7000/9383 done, running ASR 0.268
+random_untargeted_rho25: 7500/9383 done, running ASR 0.268
+random_untargeted_rho25: 8000/9383 done, running ASR 0.269
+random_untargeted_rho25: 8500/9383 done, running ASR 0.268
+random_untargeted_rho25: 9000/9383 done, running ASR 0.268
+random_untargeted_rho25: 9383/9383 done, running ASR 0.267
+{'name': 'random_untargeted_rho25', 'split': 'test', 'attack': 'random', 'goal': 'untargeted', 'rho': 0.25, 'k': 256, 'init': None, 'targeted_cam': 'true', 'cam_layer': 'layer4', 'eps': 0.00784313725490196, 'steps': 50, 'mask_steps': 0, 'grad_budget': 50, 'n': 9383, 'asr': 0.2671853303909302, 'n_success': 2507, 'clean_acc': 0.9383, 'seconds': 438.19037532806396}
+
+$ /usr/bin/python3 main.py --mode attack --n-images -1 --attack-batch 500 --cam-layer layer4 --targeted-cam true --attack gradcam --goal untargeted --rho 0.5 --steps 50 --data-root data --threads 4
+gradcam_untargeted_rho50: 500/9383 done, running ASR 0.816
+gradcam_untargeted_rho50: 1000/9383 done, running ASR 0.816
+gradcam_untargeted_rho50: 1500/9383 done, running ASR 0.813
+gradcam_untargeted_rho50: 2000/9383 done, running ASR 0.812
+gradcam_untargeted_rho50: 2500/9383 done, running ASR 0.817
+gradcam_untargeted_rho50: 3000/9383 done, running ASR 0.817
+gradcam_untargeted_rho50: 3500/9383 done, running ASR 0.815
+gradcam_untargeted_rho50: 4000/9383 done, running ASR 0.816
+gradcam_untargeted_rho50: 4500/9383 done, running ASR 0.814
+gradcam_untargeted_rho50: 5000/9383 done, running ASR 0.818
+gradcam_untargeted_rho50: 5500/9383 done, running ASR 0.818
+gradcam_untargeted_rho50: 6000/9383 done, running ASR 0.820
+gradcam_untargeted_rho50: 6500/9383 done, running ASR 0.822
+gradcam_untargeted_rho50: 7000/9383 done, running ASR 0.823
+gradcam_untargeted_rho50: 7500/9383 done, running ASR 0.823
+gradcam_untargeted_rho50: 8000/9383 done, running ASR 0.822
+gradcam_untargeted_rho50: 8500/9383 done, running ASR 0.824
+gradcam_untargeted_rho50: 9000/9383 done, running ASR 0.823
+gradcam_untargeted_rho50: 9383/9383 done, running ASR 0.824
+{'name': 'gradcam_untargeted_rho50', 'split': 'test', 'attack': 'gradcam', 'goal': 'untargeted', 'rho': 0.5, 'k': 512, 'init': None, 'targeted_cam': 'true', 'cam_layer': 'layer4', 'eps': 0.00784313725490196, 'steps': 50, 'mask_steps': 0, 'grad_budget': 50, 'n': 9383, 'asr': 0.8243632316589355, 'n_success': 7735, 'clean_acc': 0.9383, 'seconds': 441.1352937221527}
+
+$ /usr/bin/python3 main.py --mode attack --n-images -1 --attack-batch 500 --cam-layer layer4 --targeted-cam true --attack random --goal untargeted --rho 0.5 --steps 50 --data-root data --threads 4
+random_untargeted_rho50: 500/9383 done, running ASR 0.680
+random_untargeted_rho50: 1000/9383 done, running ASR 0.667
+random_untargeted_rho50: 1500/9383 done, running ASR 0.668
+random_untargeted_rho50: 2000/9383 done, running ASR 0.660
+random_untargeted_rho50: 2500/9383 done, running ASR 0.662
+random_untargeted_rho50: 3000/9383 done, running ASR 0.662
+random_untargeted_rho50: 3500/9383 done, running ASR 0.663
+random_untargeted_rho50: 4000/9383 done, running ASR 0.662
+random_untargeted_rho50: 4500/9383 done, running ASR 0.663
+random_untargeted_rho50: 5000/9383 done, running ASR 0.666
+random_untargeted_rho50: 5500/9383 done, running ASR 0.667
+random_untargeted_rho50: 6000/9383 done, running ASR 0.666
+random_untargeted_rho50: 6500/9383 done, running ASR 0.670
+random_untargeted_rho50: 7000/9383 done, running ASR 0.670
+random_untargeted_rho50: 7500/9383 done, running ASR 0.668
+random_untargeted_rho50: 8000/9383 done, running ASR 0.668
+random_untargeted_rho50: 8500/9383 done, running ASR 0.669
+random_untargeted_rho50: 9000/9383 done, running ASR 0.669
+random_untargeted_rho50: 9383/9383 done, running ASR 0.670
+{'name': 'random_untargeted_rho50', 'split': 'test', 'attack': 'random', 'goal': 'untargeted', 'rho': 0.5, 'k': 512, 'init': None, 'targeted_cam': 'true', 'cam_layer': 'layer4', 'eps': 0.00784313725490196, 'steps': 50, 'mask_steps': 0, 'grad_budget': 50, 'n': 9383, 'asr': 0.6699349880218506, 'n_success': 6286, 'clean_acc': 0.9383, 'seconds': 436.93026399612427}
+
+$ /usr/bin/python3 main.py --mode attack --n-images -1 --attack-batch 500 --cam-layer layer4 --targeted-cam true --attack gradcam --goal targeted --rho 0.25 --steps 50 --data-root data --threads 4
+gradcam_targeted_rho25_cam-true: 500/9383 done, running ASR 0.204
+gradcam_targeted_rho25_cam-true: 1000/9383 done, running ASR 0.205
+gradcam_targeted_rho25_cam-true: 1500/9383 done, running ASR 0.183
+gradcam_targeted_rho25_cam-true: 2000/9383 done, running ASR 0.177
+gradcam_targeted_rho25_cam-true: 2500/9383 done, running ASR 0.178
+gradcam_targeted_rho25_cam-true: 3000/9383 done, running ASR 0.180
+gradcam_targeted_rho25_cam-true: 3500/9383 done, running ASR 0.183
+gradcam_targeted_rho25_cam-true: 4000/9383 done, running ASR 0.182
+gradcam_targeted_rho25_cam-true: 4500/9383 done, running ASR 0.182
+gradcam_targeted_rho25_cam-true: 5000/9383 done, running ASR 0.182
+gradcam_targeted_rho25_cam-true: 5500/9383 done, running ASR 0.183
+gradcam_targeted_rho25_cam-true: 6000/9383 done, running ASR 0.184
+gradcam_targeted_rho25_cam-true: 6500/9383 done, running ASR 0.186
+gradcam_targeted_rho25_cam-true: 7000/9383 done, running ASR 0.186
+gradcam_targeted_rho25_cam-true: 7500/9383 done, running ASR 0.184
+gradcam_targeted_rho25_cam-true: 8000/9383 done, running ASR 0.185
+gradcam_targeted_rho25_cam-true: 8500/9383 done, running ASR 0.185
+gradcam_targeted_rho25_cam-true: 9000/9383 done, running ASR 0.184
+gradcam_targeted_rho25_cam-true: 9383/9383 done, running ASR 0.184
+{'name': 'gradcam_targeted_rho25_cam-true', 'split': 'test', 'attack': 'gradcam', 'goal': 'targeted', 'rho': 0.25, 'k': 256, 'init': None, 'targeted_cam': 'true', 'cam_layer': 'layer4', 'eps': 0.00784313725490196, 'steps': 50, 'mask_steps': 0, 'grad_budget': 50, 'n': 9383, 'asr': 0.18426942825317383, 'n_success': 1729, 'clean_acc': 0.9383, 'seconds': 442.02992272377014}
+
+$ /usr/bin/python3 main.py --mode attack --n-images -1 --attack-batch 500 --cam-layer layer4 --targeted-cam true --attack random --goal targeted --rho 0.25 --steps 50 --data-root data --threads 4
+random_targeted_rho25: 500/9383 done, running ASR 0.068
+random_targeted_rho25: 1000/9383 done, running ASR 0.064
+random_targeted_rho25: 1500/9383 done, running ASR 0.060
+random_targeted_rho25: 2000/9383 done, running ASR 0.064
+random_targeted_rho25: 2500/9383 done, running ASR 0.062
+random_targeted_rho25: 3000/9383 done, running ASR 0.065
+random_targeted_rho25: 3500/9383 done, running ASR 0.065
+random_targeted_rho25: 4000/9383 done, running ASR 0.064
+random_targeted_rho25: 4500/9383 done, running ASR 0.064
+random_targeted_rho25: 5000/9383 done, running ASR 0.064
+random_targeted_rho25: 5500/9383 done, running ASR 0.064
+random_targeted_rho25: 6000/9383 done, running ASR 0.065
+random_targeted_rho25: 6500/9383 done, running ASR 0.065
+random_targeted_rho25: 7000/9383 done, running ASR 0.064
+random_targeted_rho25: 7500/9383 done, running ASR 0.065
+random_targeted_rho25: 8000/9383 done, running ASR 0.064
+random_targeted_rho25: 8500/9383 done, running ASR 0.064
+random_targeted_rho25: 9000/9383 done, running ASR 0.063
+random_targeted_rho25: 9383/9383 done, running ASR 0.063
+{'name': 'random_targeted_rho25', 'split': 'test', 'attack': 'random', 'goal': 'targeted', 'rho': 0.25, 'k': 256, 'init': None, 'targeted_cam': 'true', 'cam_layer': 'layer4', 'eps': 0.00784313725490196, 'steps': 50, 'mask_steps': 0, 'grad_budget': 50, 'n': 9383, 'asr': 0.06341255456209183, 'n_success': 595, 'clean_acc': 0.9383, 'seconds': 437.7060260772705}
+
+$ /usr/bin/python3 main.py --mode attack --n-images -1 --attack-batch 500 --cam-layer layer4 --targeted-cam true --attack gradcam --goal targeted --rho 0.5 --steps 50 --data-root data --threads 4
+gradcam_targeted_rho50_cam-true: 500/9383 done, running ASR 0.508
+gradcam_targeted_rho50_cam-true: 1000/9383 done, running ASR 0.510
+gradcam_targeted_rho50_cam-true: 1500/9383 done, running ASR 0.498
+gradcam_targeted_rho50_cam-true: 2000/9383 done, running ASR 0.496
+gradcam_targeted_rho50_cam-true: 2500/9383 done, running ASR 0.508
+gradcam_targeted_rho50_cam-true: 3000/9383 done, running ASR 0.510
+gradcam_targeted_rho50_cam-true: 3500/9383 done, running ASR 0.511
+gradcam_targeted_rho50_cam-true: 4000/9383 done, running ASR 0.505
+gradcam_targeted_rho50_cam-true: 4500/9383 done, running ASR 0.504
+gradcam_targeted_rho50_cam-true: 5000/9383 done, running ASR 0.502
+gradcam_targeted_rho50_cam-true: 5500/9383 done, running ASR 0.504
+gradcam_targeted_rho50_cam-true: 6000/9383 done, running ASR 0.506
+gradcam_targeted_rho50_cam-true: 6500/9383 done, running ASR 0.509
+gradcam_targeted_rho50_cam-true: 7000/9383 done, running ASR 0.508
+gradcam_targeted_rho50_cam-true: 7500/9383 done, running ASR 0.506
+gradcam_targeted_rho50_cam-true: 8000/9383 done, running ASR 0.508
+gradcam_targeted_rho50_cam-true: 8500/9383 done, running ASR 0.508
+gradcam_targeted_rho50_cam-true: 9000/9383 done, running ASR 0.508
+gradcam_targeted_rho50_cam-true: 9383/9383 done, running ASR 0.508
+{'name': 'gradcam_targeted_rho50_cam-true', 'split': 'test', 'attack': 'gradcam', 'goal': 'targeted', 'rho': 0.5, 'k': 512, 'init': None, 'targeted_cam': 'true', 'cam_layer': 'layer4', 'eps': 0.00784313725490196, 'steps': 50, 'mask_steps': 0, 'grad_budget': 50, 'n': 9383, 'asr': 0.5083661675453186, 'n_success': 4770, 'clean_acc': 0.9383, 'seconds': 440.9945240020752}
+
+$ /usr/bin/python3 main.py --mode attack --n-images -1 --attack-batch 500 --cam-layer layer4 --targeted-cam true --attack random --goal targeted --rho 0.5 --steps 50 --data-root data --threads 4
+random_targeted_rho50: 500/9383 done, running ASR 0.334
+random_targeted_rho50: 1000/9383 done, running ASR 0.330
+random_targeted_rho50: 1500/9383 done, running ASR 0.318
+random_targeted_rho50: 2000/9383 done, running ASR 0.309
+random_targeted_rho50: 2500/9383 done, running ASR 0.314
+random_targeted_rho50: 3000/9383 done, running ASR 0.316
+random_targeted_rho50: 3500/9383 done, running ASR 0.317
+random_targeted_rho50: 4000/9383 done, running ASR 0.312
+random_targeted_rho50: 4500/9383 done, running ASR 0.313
+random_targeted_rho50: 5000/9383 done, running ASR 0.313
+random_targeted_rho50: 5500/9383 done, running ASR 0.313
+random_targeted_rho50: 6000/9383 done, running ASR 0.314
+random_targeted_rho50: 6500/9383 done, running ASR 0.316
+random_targeted_rho50: 7000/9383 done, running ASR 0.316
+random_targeted_rho50: 7500/9383 done, running ASR 0.313
+random_targeted_rho50: 8000/9383 done, running ASR 0.314
+random_targeted_rho50: 8500/9383 done, running ASR 0.313
+random_targeted_rho50: 9000/9383 done, running ASR 0.313
+random_targeted_rho50: 9383/9383 done, running ASR 0.314
+{'name': 'random_targeted_rho50', 'split': 'test', 'attack': 'random', 'goal': 'targeted', 'rho': 0.5, 'k': 512, 'init': None, 'targeted_cam': 'true', 'cam_layer': 'layer4', 'eps': 0.00784313725490196, 'steps': 50, 'mask_steps': 0, 'grad_budget': 50, 'n': 9383, 'asr': 0.3140786588191986, 'n_success': 2947, 'clean_acc': 0.9383, 'seconds': 438.1913619041443}
+
+$ /usr/bin/python3 main.py --mode attack --n-images -1 --attack-batch 500 --cam-layer layer4 --attack gradcam --goal targeted --rho 0.25 --steps 50 --targeted-cam target --data-root data --threads 4
+gradcam_targeted_rho25_cam-target: 500/9383 done, running ASR 0.096
+gradcam_targeted_rho25_cam-target: 1000/9383 done, running ASR 0.096
+gradcam_targeted_rho25_cam-target: 1500/9383 done, running ASR 0.084
+gradcam_targeted_rho25_cam-target: 2000/9383 done, running ASR 0.086
+gradcam_targeted_rho25_cam-target: 2500/9383 done, running ASR 0.085
+gradcam_targeted_rho25_cam-target: 3000/9383 done, running ASR 0.087
+gradcam_targeted_rho25_cam-target: 3500/9383 done, running ASR 0.088
+gradcam_targeted_rho25_cam-target: 4000/9383 done, running ASR 0.087
+gradcam_targeted_rho25_cam-target: 4500/9383 done, running ASR 0.086
+gradcam_targeted_rho25_cam-target: 5000/9383 done, running ASR 0.087
+gradcam_targeted_rho25_cam-target: 5500/9383 done, running ASR 0.086
+gradcam_targeted_rho25_cam-target: 6000/9383 done, running ASR 0.086
+gradcam_targeted_rho25_cam-target: 6500/9383 done, running ASR 0.087
+gradcam_targeted_rho25_cam-target: 7000/9383 done, running ASR 0.086
+gradcam_targeted_rho25_cam-target: 7500/9383 done, running ASR 0.086
+gradcam_targeted_rho25_cam-target: 8000/9383 done, running ASR 0.085
+gradcam_targeted_rho25_cam-target: 8500/9383 done, running ASR 0.085
+gradcam_targeted_rho25_cam-target: 9000/9383 done, running ASR 0.085
+gradcam_targeted_rho25_cam-target: 9383/9383 done, running ASR 0.085
+{'name': 'gradcam_targeted_rho25_cam-target', 'split': 'test', 'attack': 'gradcam', 'goal': 'targeted', 'rho': 0.25, 'k': 256, 'init': None, 'targeted_cam': 'target', 'cam_layer': 'layer4', 'eps': 0.00784313725490196, 'steps': 50, 'mask_steps': 0, 'grad_budget': 50, 'n': 9383, 'asr': 0.0846211239695549, 'n_success': 794, 'clean_acc': 0.9383, 'seconds': 442.86425948143005}
+
+$ /usr/bin/python3 main.py --mode attack --n-images -1 --attack-batch 500 --cam-layer layer4 --attack gradcam --goal targeted --rho 0.5 --steps 50 --targeted-cam target --data-root data --threads 4
+gradcam_targeted_rho50_cam-target: 500/9383 done, running ASR 0.290
+gradcam_targeted_rho50_cam-target: 1000/9383 done, running ASR 0.289
+gradcam_targeted_rho50_cam-target: 1500/9383 done, running ASR 0.283
+gradcam_targeted_rho50_cam-target: 2000/9383 done, running ASR 0.281
+gradcam_targeted_rho50_cam-target: 2500/9383 done, running ASR 0.290
+gradcam_targeted_rho50_cam-target: 3000/9383 done, running ASR 0.292
+gradcam_targeted_rho50_cam-target: 3500/9383 done, running ASR 0.294
+gradcam_targeted_rho50_cam-target: 4000/9383 done, running ASR 0.292
+gradcam_targeted_rho50_cam-target: 4500/9383 done, running ASR 0.291
+gradcam_targeted_rho50_cam-target: 5000/9383 done, running ASR 0.288
+gradcam_targeted_rho50_cam-target: 5500/9383 done, running ASR 0.288
+gradcam_targeted_rho50_cam-target: 6000/9383 done, running ASR 0.288
+gradcam_targeted_rho50_cam-target: 6500/9383 done, running ASR 0.291
+gradcam_targeted_rho50_cam-target: 7000/9383 done, running ASR 0.291
+gradcam_targeted_rho50_cam-target: 7500/9383 done, running ASR 0.288
+gradcam_targeted_rho50_cam-target: 8000/9383 done, running ASR 0.289
+gradcam_targeted_rho50_cam-target: 8500/9383 done, running ASR 0.290
+gradcam_targeted_rho50_cam-target: 9000/9383 done, running ASR 0.289
+gradcam_targeted_rho50_cam-target: 9383/9383 done, running ASR 0.290
+{'name': 'gradcam_targeted_rho50_cam-target', 'split': 'test', 'attack': 'gradcam', 'goal': 'targeted', 'rho': 0.5, 'k': 512, 'init': None, 'targeted_cam': 'target', 'cam_layer': 'layer4', 'eps': 0.00784313725490196, 'steps': 50, 'mask_steps': 0, 'grad_budget': 50, 'n': 9383, 'asr': 0.2902056872844696, 'n_success': 2723, 'clean_acc': 0.9383, 'seconds': 443.12265276908875}
+
+$ /usr/bin/python3 main.py --mode attack --n-images -1 --attack-batch 500 --cam-layer layer4 --attack gradcam --goal targeted --rho 0.25 --steps 50 --targeted-cam margin --data-root data --threads 4
+gradcam_targeted_rho25_cam-margin: 500/9383 done, running ASR 0.042
+gradcam_targeted_rho25_cam-margin: 1000/9383 done, running ASR 0.037
+gradcam_targeted_rho25_cam-margin: 1500/9383 done, running ASR 0.031
+gradcam_targeted_rho25_cam-margin: 2000/9383 done, running ASR 0.037
+gradcam_targeted_rho25_cam-margin: 2500/9383 done, running ASR 0.035
+gradcam_targeted_rho25_cam-margin: 3000/9383 done, running ASR 0.035
+gradcam_targeted_rho25_cam-margin: 3500/9383 done, running ASR 0.035
+gradcam_targeted_rho25_cam-margin: 4000/9383 done, running ASR 0.035
+gradcam_targeted_rho25_cam-margin: 4500/9383 done, running ASR 0.036
+gradcam_targeted_rho25_cam-margin: 5000/9383 done, running ASR 0.036
+gradcam_targeted_rho25_cam-margin: 5500/9383 done, running ASR 0.035
+gradcam_targeted_rho25_cam-margin: 6000/9383 done, running ASR 0.036
+gradcam_targeted_rho25_cam-margin: 6500/9383 done, running ASR 0.036
+gradcam_targeted_rho25_cam-margin: 7000/9383 done, running ASR 0.035
+gradcam_targeted_rho25_cam-margin: 7500/9383 done, running ASR 0.035
+gradcam_targeted_rho25_cam-margin: 8000/9383 done, running ASR 0.035
+gradcam_targeted_rho25_cam-margin: 8500/9383 done, running ASR 0.036
+gradcam_targeted_rho25_cam-margin: 9000/9383 done, running ASR 0.035
+gradcam_targeted_rho25_cam-margin: 9383/9383 done, running ASR 0.035
+{'name': 'gradcam_targeted_rho25_cam-margin', 'split': 'test', 'attack': 'gradcam', 'goal': 'targeted', 'rho': 0.25, 'k': 256, 'init': None, 'targeted_cam': 'margin', 'cam_layer': 'layer4', 'eps': 0.00784313725490196, 'steps': 50, 'mask_steps': 0, 'grad_budget': 50, 'n': 9383, 'asr': 0.034956835210323334, 'n_success': 328, 'clean_acc': 0.9383, 'seconds': 442.11520528793335}
+
+$ /usr/bin/python3 main.py --mode attack --n-images -1 --attack-batch 500 --cam-layer layer4 --attack gradcam --goal targeted --rho 0.5 --steps 50 --targeted-cam margin --data-root data --threads 4
+gradcam_targeted_rho50_cam-margin: 500/9383 done, running ASR 0.206
+gradcam_targeted_rho50_cam-margin: 1000/9383 done, running ASR 0.190
+gradcam_targeted_rho50_cam-margin: 1500/9383 done, running ASR 0.178
+gradcam_targeted_rho50_cam-margin: 2000/9383 done, running ASR 0.172
+gradcam_targeted_rho50_cam-margin: 2500/9383 done, running ASR 0.172
+gradcam_targeted_rho50_cam-margin: 3000/9383 done, running ASR 0.172
+gradcam_targeted_rho50_cam-margin: 3500/9383 done, running ASR 0.175
+gradcam_targeted_rho50_cam-margin: 4000/9383 done, running ASR 0.172
+gradcam_targeted_rho50_cam-margin: 4500/9383 done, running ASR 0.171
+gradcam_targeted_rho50_cam-margin: 5000/9383 done, running ASR 0.170
+gradcam_targeted_rho50_cam-margin: 5500/9383 done, running ASR 0.169
+gradcam_targeted_rho50_cam-margin: 6000/9383 done, running ASR 0.169
+gradcam_targeted_rho50_cam-margin: 6500/9383 done, running ASR 0.171
+gradcam_targeted_rho50_cam-margin: 7000/9383 done, running ASR 0.171
+gradcam_targeted_rho50_cam-margin: 7500/9383 done, running ASR 0.171
+gradcam_targeted_rho50_cam-margin: 8000/9383 done, running ASR 0.172
+gradcam_targeted_rho50_cam-margin: 8500/9383 done, running ASR 0.172
+gradcam_targeted_rho50_cam-margin: 9000/9383 done, running ASR 0.173
+gradcam_targeted_rho50_cam-margin: 9383/9383 done, running ASR 0.172
+{'name': 'gradcam_targeted_rho50_cam-margin', 'split': 'test', 'attack': 'gradcam', 'goal': 'targeted', 'rho': 0.5, 'k': 512, 'init': None, 'targeted_cam': 'margin', 'cam_layer': 'layer4', 'eps': 0.00784313725490196, 'steps': 50, 'mask_steps': 0, 'grad_budget': 50, 'n': 9383, 'asr': 0.17233294248580933, 'n_success': 1617, 'clean_acc': 0.9383, 'seconds': 441.1627233028412}
+
+$ /usr/bin/python3 main.py --mode attack --n-images -1 --attack-batch 500 --cam-layer layer4 --targeted-cam true --attack random --goal untargeted --rho 1.0 --steps 50 --data-root data --threads 4
+random_untargeted_rho100: 500/9383 done, running ASR 0.962
+random_untargeted_rho100: 1000/9383 done, running ASR 0.967
+random_untargeted_rho100: 1500/9383 done, running ASR 0.964
+random_untargeted_rho100: 2000/9383 done, running ASR 0.966
+random_untargeted_rho100: 2500/9383 done, running ASR 0.966
+random_untargeted_rho100: 3000/9383 done, running ASR 0.967
+random_untargeted_rho100: 3500/9383 done, running ASR 0.967
+random_untargeted_rho100: 4000/9383 done, running ASR 0.967
+random_untargeted_rho100: 4500/9383 done, running ASR 0.965
+random_untargeted_rho100: 5000/9383 done, running ASR 0.965
+random_untargeted_rho100: 5500/9383 done, running ASR 0.966
+random_untargeted_rho100: 6000/9383 done, running ASR 0.965
+random_untargeted_rho100: 6500/9383 done, running ASR 0.966
+random_untargeted_rho100: 7000/9383 done, running ASR 0.966
+random_untargeted_rho100: 7500/9383 done, running ASR 0.967
+random_untargeted_rho100: 8000/9383 done, running ASR 0.967
+random_untargeted_rho100: 8500/9383 done, running ASR 0.967
+random_untargeted_rho100: 9000/9383 done, running ASR 0.967
+random_untargeted_rho100: 9383/9383 done, running ASR 0.967
+{'name': 'random_untargeted_rho100', 'split': 'test', 'attack': 'random', 'goal': 'untargeted', 'rho': 1.0, 'k': 1024, 'init': None, 'targeted_cam': 'true', 'cam_layer': 'layer4', 'eps': 0.00784313725490196, 'steps': 50, 'mask_steps': 0, 'grad_budget': 50, 'n': 9383, 'asr': 0.9669615030288696, 'n_success': 9073, 'clean_acc': 0.9383, 'seconds': 437.16405510902405}
+
+$ /usr/bin/python3 main.py --mode attack --n-images -1 --attack-batch 500 --cam-layer layer4 --targeted-cam true --attack random --goal targeted --rho 1.0 --steps 50 --data-root data --threads 4
+random_targeted_rho100: 500/9383 done, running ASR 0.846
+random_targeted_rho100: 1000/9383 done, running ASR 0.845
+random_targeted_rho100: 1500/9383 done, running ASR 0.839
+random_targeted_rho100: 2000/9383 done, running ASR 0.837
+random_targeted_rho100: 2500/9383 done, running ASR 0.840
+random_targeted_rho100: 3000/9383 done, running ASR 0.839
+random_targeted_rho100: 3500/9383 done, running ASR 0.838
+random_targeted_rho100: 4000/9383 done, running ASR 0.836
+random_targeted_rho100: 4500/9383 done, running ASR 0.832
+random_targeted_rho100: 5000/9383 done, running ASR 0.835
+random_targeted_rho100: 5500/9383 done, running ASR 0.834
+random_targeted_rho100: 6000/9383 done, running ASR 0.835
+random_targeted_rho100: 6500/9383 done, running ASR 0.836
+random_targeted_rho100: 7000/9383 done, running ASR 0.838
+random_targeted_rho100: 7500/9383 done, running ASR 0.839
+random_targeted_rho100: 8000/9383 done, running ASR 0.840
+random_targeted_rho100: 8500/9383 done, running ASR 0.840
+random_targeted_rho100: 9000/9383 done, running ASR 0.840
+random_targeted_rho100: 9383/9383 done, running ASR 0.840
+{'name': 'random_targeted_rho100', 'split': 'test', 'attack': 'random', 'goal': 'targeted', 'rho': 1.0, 'k': 1024, 'init': None, 'targeted_cam': 'true', 'cam_layer': 'layer4', 'eps': 0.00784313725490196, 'steps': 50, 'mask_steps': 0, 'grad_budget': 50, 'n': 9383, 'asr': 0.8401364088058472, 'n_success': 7883, 'clean_acc': 0.9383, 'seconds': 439.8826684951782}
+
+$ /usr/bin/python3 main.py --mode attack --n-images -1 --attack-batch 500 --cam-layer layer4 --targeted-cam true --attack learned --init gradcam --goal untargeted --rho 0.25 --mask-steps 30 --steps 20 --data-root data --threads 4
+learned_untargeted_rho25_init-gradcam: 500/9383 done, running ASR 0.568
+learned_untargeted_rho25_init-gradcam: 1000/9383 done, running ASR 0.561
+learned_untargeted_rho25_init-gradcam: 1500/9383 done, running ASR 0.542
+learned_untargeted_rho25_init-gradcam: 2000/9383 done, running ASR 0.538
+learned_untargeted_rho25_init-gradcam: 2500/9383 done, running ASR 0.538
+learned_untargeted_rho25_init-gradcam: 3000/9383 done, running ASR 0.533
+learned_untargeted_rho25_init-gradcam: 3500/9383 done, running ASR 0.533
+learned_untargeted_rho25_init-gradcam: 4000/9383 done, running ASR 0.532
+learned_untargeted_rho25_init-gradcam: 4500/9383 done, running ASR 0.531
+learned_untargeted_rho25_init-gradcam: 5000/9383 done, running ASR 0.534
+learned_untargeted_rho25_init-gradcam: 5500/9383 done, running ASR 0.534
+learned_untargeted_rho25_init-gradcam: 6000/9383 done, running ASR 0.534
+learned_untargeted_rho25_init-gradcam: 6500/9383 done, running ASR 0.537
+learned_untargeted_rho25_init-gradcam: 7000/9383 done, running ASR 0.538
+learned_untargeted_rho25_init-gradcam: 7500/9383 done, running ASR 0.535
+learned_untargeted_rho25_init-gradcam: 8000/9383 done, running ASR 0.535
+learned_untargeted_rho25_init-gradcam: 8500/9383 done, running ASR 0.535
+learned_untargeted_rho25_init-gradcam: 9000/9383 done, running ASR 0.536
+learned_untargeted_rho25_init-gradcam: 9383/9383 done, running ASR 0.536
+{'name': 'learned_untargeted_rho25_init-gradcam', 'split': 'test', 'attack': 'learned', 'goal': 'untargeted', 'rho': 0.25, 'k': 256, 'init': 'gradcam', 'targeted_cam': 'true', 'cam_layer': 'layer4', 'eps': 0.00784313725490196, 'steps': 20, 'mask_steps': 30, 'grad_budget': 50, 'n': 9383, 'asr': 0.5360758900642395, 'n_success': 5030, 'clean_acc': 0.9383, 'seconds': 443.2751290798187}
+
+$ /usr/bin/python3 main.py --mode attack --n-images -1 --attack-batch 500 --cam-layer layer4 --targeted-cam true --attack learned --init random --goal untargeted --rho 0.25 --mask-steps 30 --steps 20 --data-root data --threads 4
+learned_untargeted_rho25_init-random: 500/9383 done, running ASR 0.322
+learned_untargeted_rho25_init-random: 1000/9383 done, running ASR 0.323
+learned_untargeted_rho25_init-random: 1500/9383 done, running ASR 0.315
+learned_untargeted_rho25_init-random: 2000/9383 done, running ASR 0.311
+learned_untargeted_rho25_init-random: 2500/9383 done, running ASR 0.311
+learned_untargeted_rho25_init-random: 3000/9383 done, running ASR 0.310
+learned_untargeted_rho25_init-random: 3500/9383 done, running ASR 0.314
+learned_untargeted_rho25_init-random: 4000/9383 done, running ASR 0.311
+learned_untargeted_rho25_init-random: 4500/9383 done, running ASR 0.310
+learned_untargeted_rho25_init-random: 5000/9383 done, running ASR 0.312
+learned_untargeted_rho25_init-random: 5500/9383 done, running ASR 0.311
+learned_untargeted_rho25_init-random: 6000/9383 done, running ASR 0.311
+learned_untargeted_rho25_init-random: 6500/9383 done, running ASR 0.313
+learned_untargeted_rho25_init-random: 7000/9383 done, running ASR 0.314
+learned_untargeted_rho25_init-random: 7500/9383 done, running ASR 0.314
+learned_untargeted_rho25_init-random: 8000/9383 done, running ASR 0.314
+learned_untargeted_rho25_init-random: 8500/9383 done, running ASR 0.314
+learned_untargeted_rho25_init-random: 9000/9383 done, running ASR 0.313
+learned_untargeted_rho25_init-random: 9383/9383 done, running ASR 0.312
+{'name': 'learned_untargeted_rho25_init-random', 'split': 'test', 'attack': 'learned', 'goal': 'untargeted', 'rho': 0.25, 'k': 256, 'init': 'random', 'targeted_cam': 'true', 'cam_layer': 'layer4', 'eps': 0.00784313725490196, 'steps': 20, 'mask_steps': 30, 'grad_budget': 50, 'n': 9383, 'asr': 0.31226685643196106, 'n_success': 2930, 'clean_acc': 0.9383, 'seconds': 439.543817281723}
+
+$ /usr/bin/python3 main.py --mode attack --n-images -1 --attack-batch 500 --cam-layer layer4 --targeted-cam true --attack learned --init gradcam --goal untargeted --rho 0.5 --mask-steps 30 --steps 20 --data-root data --threads 4
+learned_untargeted_rho50_init-gradcam: 500/9383 done, running ASR 0.836
+learned_untargeted_rho50_init-gradcam: 1000/9383 done, running ASR 0.841
+learned_untargeted_rho50_init-gradcam: 1500/9383 done, running ASR 0.834
+learned_untargeted_rho50_init-gradcam: 2000/9383 done, running ASR 0.834
+learned_untargeted_rho50_init-gradcam: 2500/9383 done, running ASR 0.838
+learned_untargeted_rho50_init-gradcam: 3000/9383 done, running ASR 0.838
+learned_untargeted_rho50_init-gradcam: 3500/9383 done, running ASR 0.834
+learned_untargeted_rho50_init-gradcam: 4000/9383 done, running ASR 0.834
+learned_untargeted_rho50_init-gradcam: 4500/9383 done, running ASR 0.832
+learned_untargeted_rho50_init-gradcam: 5000/9383 done, running ASR 0.836
+learned_untargeted_rho50_init-gradcam: 5500/9383 done, running ASR 0.837
+learned_untargeted_rho50_init-gradcam: 6000/9383 done, running ASR 0.838
+learned_untargeted_rho50_init-gradcam: 6500/9383 done, running ASR 0.839
+learned_untargeted_rho50_init-gradcam: 7000/9383 done, running ASR 0.840
+learned_untargeted_rho50_init-gradcam: 7500/9383 done, running ASR 0.839
+learned_untargeted_rho50_init-gradcam: 8000/9383 done, running ASR 0.839
+learned_untargeted_rho50_init-gradcam: 8500/9383 done, running ASR 0.841
+learned_untargeted_rho50_init-gradcam: 9000/9383 done, running ASR 0.840
+learned_untargeted_rho50_init-gradcam: 9383/9383 done, running ASR 0.841
+{'name': 'learned_untargeted_rho50_init-gradcam', 'split': 'test', 'attack': 'learned', 'goal': 'untargeted', 'rho': 0.5, 'k': 512, 'init': 'gradcam', 'targeted_cam': 'true', 'cam_layer': 'layer4', 'eps': 0.00784313725490196, 'steps': 20, 'mask_steps': 30, 'grad_budget': 50, 'n': 9383, 'asr': 0.8413087725639343, 'n_success': 7894, 'clean_acc': 0.9383, 'seconds': 443.14856815338135}
+
+$ /usr/bin/python3 main.py --mode attack --n-images -1 --attack-batch 500 --cam-layer layer4 --targeted-cam true --attack learned --init random --goal untargeted --rho 0.5 --mask-steps 30 --steps 20 --data-root data --threads 4
+learned_untargeted_rho50_init-random: 500/9383 done, running ASR 0.720
+learned_untargeted_rho50_init-random: 1000/9383 done, running ASR 0.722
+learned_untargeted_rho50_init-random: 1500/9383 done, running ASR 0.717
+learned_untargeted_rho50_init-random: 2000/9383 done, running ASR 0.712
+learned_untargeted_rho50_init-random: 2500/9383 done, running ASR 0.712
+learned_untargeted_rho50_init-random: 3000/9383 done, running ASR 0.712
+learned_untargeted_rho50_init-random: 3500/9383 done, running ASR 0.711
+learned_untargeted_rho50_init-random: 4000/9383 done, running ASR 0.711
+learned_untargeted_rho50_init-random: 4500/9383 done, running ASR 0.711
+learned_untargeted_rho50_init-random: 5000/9383 done, running ASR 0.714
+learned_untargeted_rho50_init-random: 5500/9383 done, running ASR 0.715
+learned_untargeted_rho50_init-random: 6000/9383 done, running ASR 0.714
+learned_untargeted_rho50_init-random: 6500/9383 done, running ASR 0.717
+learned_untargeted_rho50_init-random: 7000/9383 done, running ASR 0.717
+learned_untargeted_rho50_init-random: 7500/9383 done, running ASR 0.716
+learned_untargeted_rho50_init-random: 8000/9383 done, running ASR 0.717
+learned_untargeted_rho50_init-random: 8500/9383 done, running ASR 0.719
+learned_untargeted_rho50_init-random: 9000/9383 done, running ASR 0.719
+learned_untargeted_rho50_init-random: 9383/9383 done, running ASR 0.720
+{'name': 'learned_untargeted_rho50_init-random', 'split': 'test', 'attack': 'learned', 'goal': 'untargeted', 'rho': 0.5, 'k': 512, 'init': 'random', 'targeted_cam': 'true', 'cam_layer': 'layer4', 'eps': 0.00784313725490196, 'steps': 20, 'mask_steps': 30, 'grad_budget': 50, 'n': 9383, 'asr': 0.7204518914222717, 'n_success': 6760, 'clean_acc': 0.9383, 'seconds': 439.1638534069061}
+
+$ /usr/bin/python3 main.py --mode attack --n-images -1 --attack-batch 500 --cam-layer layer4 --targeted-cam true --attack learned --init gradcam --goal targeted --rho 0.25 --mask-steps 30 --steps 20 --data-root data --threads 4
+learned_targeted_rho25_init-gradcam_cam-true: 500/9383 done, running ASR 0.234
+learned_targeted_rho25_init-gradcam_cam-true: 1000/9383 done, running ASR 0.237
+learned_targeted_rho25_init-gradcam_cam-true: 1500/9383 done, running ASR 0.221
+learned_targeted_rho25_init-gradcam_cam-true: 2000/9383 done, running ASR 0.213
+learned_targeted_rho25_init-gradcam_cam-true: 2500/9383 done, running ASR 0.213
+learned_targeted_rho25_init-gradcam_cam-true: 3000/9383 done, running ASR 0.215
+learned_targeted_rho25_init-gradcam_cam-true: 3500/9383 done, running ASR 0.216
+learned_targeted_rho25_init-gradcam_cam-true: 4000/9383 done, running ASR 0.213
+learned_targeted_rho25_init-gradcam_cam-true: 4500/9383 done, running ASR 0.213
+learned_targeted_rho25_init-gradcam_cam-true: 5000/9383 done, running ASR 0.212
+learned_targeted_rho25_init-gradcam_cam-true: 5500/9383 done, running ASR 0.213
+learned_targeted_rho25_init-gradcam_cam-true: 6000/9383 done, running ASR 0.214
+learned_targeted_rho25_init-gradcam_cam-true: 6500/9383 done, running ASR 0.217
+learned_targeted_rho25_init-gradcam_cam-true: 7000/9383 done, running ASR 0.217
+learned_targeted_rho25_init-gradcam_cam-true: 7500/9383 done, running ASR 0.215
+learned_targeted_rho25_init-gradcam_cam-true: 8000/9383 done, running ASR 0.215
+learned_targeted_rho25_init-gradcam_cam-true: 8500/9383 done, running ASR 0.215
+learned_targeted_rho25_init-gradcam_cam-true: 9000/9383 done, running ASR 0.214
+learned_targeted_rho25_init-gradcam_cam-true: 9383/9383 done, running ASR 0.214
+{'name': 'learned_targeted_rho25_init-gradcam_cam-true', 'split': 'test', 'attack': 'learned', 'goal': 'targeted', 'rho': 0.25, 'k': 256, 'init': 'gradcam', 'targeted_cam': 'true', 'cam_layer': 'layer4', 'eps': 0.00784313725490196, 'steps': 20, 'mask_steps': 30, 'grad_budget': 50, 'n': 9383, 'asr': 0.2142172008752823, 'n_success': 2010, 'clean_acc': 0.9383, 'seconds': 442.5385739803314}
+
+$ /usr/bin/python3 main.py --mode attack --n-images -1 --attack-batch 500 --cam-layer layer4 --targeted-cam true --attack learned --init random --goal targeted --rho 0.25 --mask-steps 30 --steps 20 --data-root data --threads 4
+learned_targeted_rho25_init-random: 500/9383 done, running ASR 0.102
+learned_targeted_rho25_init-random: 1000/9383 done, running ASR 0.095
+learned_targeted_rho25_init-random: 1500/9383 done, running ASR 0.089
+learned_targeted_rho25_init-random: 2000/9383 done, running ASR 0.087
+learned_targeted_rho25_init-random: 2500/9383 done, running ASR 0.084
+learned_targeted_rho25_init-random: 3000/9383 done, running ASR 0.086
+learned_targeted_rho25_init-random: 3500/9383 done, running ASR 0.088
+learned_targeted_rho25_init-random: 4000/9383 done, running ASR 0.087
+learned_targeted_rho25_init-random: 4500/9383 done, running ASR 0.088
+learned_targeted_rho25_init-random: 5000/9383 done, running ASR 0.088
+learned_targeted_rho25_init-random: 5500/9383 done, running ASR 0.088
+learned_targeted_rho25_init-random: 6000/9383 done, running ASR 0.089
+learned_targeted_rho25_init-random: 6500/9383 done, running ASR 0.090
+learned_targeted_rho25_init-random: 7000/9383 done, running ASR 0.090
+learned_targeted_rho25_init-random: 7500/9383 done, running ASR 0.091
+learned_targeted_rho25_init-random: 8000/9383 done, running ASR 0.090
+learned_targeted_rho25_init-random: 8500/9383 done, running ASR 0.090
+learned_targeted_rho25_init-random: 9000/9383 done, running ASR 0.090
+learned_targeted_rho25_init-random: 9383/9383 done, running ASR 0.091
+{'name': 'learned_targeted_rho25_init-random', 'split': 'test', 'attack': 'learned', 'goal': 'targeted', 'rho': 0.25, 'k': 256, 'init': 'random', 'targeted_cam': 'true', 'cam_layer': 'layer4', 'eps': 0.00784313725490196, 'steps': 20, 'mask_steps': 30, 'grad_budget': 50, 'n': 9383, 'asr': 0.09069593995809555, 'n_success': 851, 'clean_acc': 0.9383, 'seconds': 438.161612033844}
+
+$ /usr/bin/python3 main.py --mode attack --n-images -1 --attack-batch 500 --cam-layer layer4 --targeted-cam true --attack learned --init gradcam --goal targeted --rho 0.5 --mask-steps 30 --steps 20 --data-root data --threads 4
+learned_targeted_rho50_init-gradcam_cam-true: 500/9383 done, running ASR 0.576
+learned_targeted_rho50_init-gradcam_cam-true: 1000/9383 done, running ASR 0.567
+learned_targeted_rho50_init-gradcam_cam-true: 1500/9383 done, running ASR 0.557
+learned_targeted_rho50_init-gradcam_cam-true: 2000/9383 done, running ASR 0.553
+learned_targeted_rho50_init-gradcam_cam-true: 2500/9383 done, running ASR 0.562
+learned_targeted_rho50_init-gradcam_cam-true: 3000/9383 done, running ASR 0.563
+learned_targeted_rho50_init-gradcam_cam-true: 3500/9383 done, running ASR 0.561
+learned_targeted_rho50_init-gradcam_cam-true: 4000/9383 done, running ASR 0.555
+learned_targeted_rho50_init-gradcam_cam-true: 4500/9383 done, running ASR 0.553
+learned_targeted_rho50_init-gradcam_cam-true: 5000/9383 done, running ASR 0.551
+learned_targeted_rho50_init-gradcam_cam-true: 5500/9383 done, running ASR 0.553
+learned_targeted_rho50_init-gradcam_cam-true: 6000/9383 done, running ASR 0.554
+learned_targeted_rho50_init-gradcam_cam-true: 6500/9383 done, running ASR 0.556
+learned_targeted_rho50_init-gradcam_cam-true: 7000/9383 done, running ASR 0.556
+learned_targeted_rho50_init-gradcam_cam-true: 7500/9383 done, running ASR 0.554
+learned_targeted_rho50_init-gradcam_cam-true: 8000/9383 done, running ASR 0.555
+learned_targeted_rho50_init-gradcam_cam-true: 8500/9383 done, running ASR 0.556
+learned_targeted_rho50_init-gradcam_cam-true: 9000/9383 done, running ASR 0.556
+learned_targeted_rho50_init-gradcam_cam-true: 9383/9383 done, running ASR 0.556
+{'name': 'learned_targeted_rho50_init-gradcam_cam-true', 'split': 'test', 'attack': 'learned', 'goal': 'targeted', 'rho': 0.5, 'k': 512, 'init': 'gradcam', 'targeted_cam': 'true', 'cam_layer': 'layer4', 'eps': 0.00784313725490196, 'steps': 20, 'mask_steps': 30, 'grad_budget': 50, 'n': 9383, 'asr': 0.5560055375099182, 'n_success': 5217, 'clean_acc': 0.9383, 'seconds': 443.0345125198364}
+
+$ /usr/bin/python3 main.py --mode attack --n-images -1 --attack-batch 500 --cam-layer layer4 --targeted-cam true --attack learned --init random --goal targeted --rho 0.5 --mask-steps 30 --steps 20 --data-root data --threads 4
+learned_targeted_rho50_init-random: 500/9383 done, running ASR 0.428
+learned_targeted_rho50_init-random: 1000/9383 done, running ASR 0.413
+learned_targeted_rho50_init-random: 1500/9383 done, running ASR 0.404
+learned_targeted_rho50_init-random: 2000/9383 done, running ASR 0.396
+learned_targeted_rho50_init-random: 2500/9383 done, running ASR 0.402
+learned_targeted_rho50_init-random: 3000/9383 done, running ASR 0.403
+learned_targeted_rho50_init-random: 3500/9383 done, running ASR 0.401
+learned_targeted_rho50_init-random: 4000/9383 done, running ASR 0.398
+learned_targeted_rho50_init-random: 4500/9383 done, running ASR 0.396
+learned_targeted_rho50_init-random: 5000/9383 done, running ASR 0.396
+learned_targeted_rho50_init-random: 5500/9383 done, running ASR 0.396
+learned_targeted_rho50_init-random: 6000/9383 done, running ASR 0.396
+learned_targeted_rho50_init-random: 6500/9383 done, running ASR 0.399
+learned_targeted_rho50_init-random: 7000/9383 done, running ASR 0.399
+learned_targeted_rho50_init-random: 7500/9383 done, running ASR 0.397
+learned_targeted_rho50_init-random: 8000/9383 done, running ASR 0.398
+learned_targeted_rho50_init-random: 8500/9383 done, running ASR 0.397
+learned_targeted_rho50_init-random: 9000/9383 done, running ASR 0.397
+learned_targeted_rho50_init-random: 9383/9383 done, running ASR 0.398
+{'name': 'learned_targeted_rho50_init-random', 'split': 'test', 'attack': 'learned', 'goal': 'targeted', 'rho': 0.5, 'k': 512, 'init': 'random', 'targeted_cam': 'true', 'cam_layer': 'layer4', 'eps': 0.00784313725490196, 'steps': 20, 'mask_steps': 30, 'grad_budget': 50, 'n': 9383, 'asr': 0.39763402938842773, 'n_success': 3731, 'clean_acc': 0.9383, 'seconds': 439.3156521320343}
+
+$ /usr/bin/python3 main.py --mode attack --n-images -1 --attack-batch 500 --cam-layer layer4 --attack learned --init gradcam --goal targeted --rho 0.25 --mask-steps 30 --steps 20 --targeted-cam margin --data-root data --threads 4
+learned_targeted_rho25_init-gradcam_cam-margin: 500/9383 done, running ASR 0.060
+learned_targeted_rho25_init-gradcam_cam-margin: 1000/9383 done, running ASR 0.054
+learned_targeted_rho25_init-gradcam_cam-margin: 1500/9383 done, running ASR 0.047
+learned_targeted_rho25_init-gradcam_cam-margin: 2000/9383 done, running ASR 0.053
+learned_targeted_rho25_init-gradcam_cam-margin: 2500/9383 done, running ASR 0.050
+learned_targeted_rho25_init-gradcam_cam-margin: 3000/9383 done, running ASR 0.052
+learned_targeted_rho25_init-gradcam_cam-margin: 3500/9383 done, running ASR 0.053
+learned_targeted_rho25_init-gradcam_cam-margin: 4000/9383 done, running ASR 0.052
+learned_targeted_rho25_init-gradcam_cam-margin: 4500/9383 done, running ASR 0.052
+learned_targeted_rho25_init-gradcam_cam-margin: 5000/9383 done, running ASR 0.052
+learned_targeted_rho25_init-gradcam_cam-margin: 5500/9383 done, running ASR 0.053
+learned_targeted_rho25_init-gradcam_cam-margin: 6000/9383 done, running ASR 0.053
+learned_targeted_rho25_init-gradcam_cam-margin: 6500/9383 done, running ASR 0.053
+learned_targeted_rho25_init-gradcam_cam-margin: 7000/9383 done, running ASR 0.052
+learned_targeted_rho25_init-gradcam_cam-margin: 7500/9383 done, running ASR 0.052
+learned_targeted_rho25_init-gradcam_cam-margin: 8000/9383 done, running ASR 0.052
+learned_targeted_rho25_init-gradcam_cam-margin: 8500/9383 done, running ASR 0.052
+learned_targeted_rho25_init-gradcam_cam-margin: 9000/9383 done, running ASR 0.051
+learned_targeted_rho25_init-gradcam_cam-margin: 9383/9383 done, running ASR 0.051
+{'name': 'learned_targeted_rho25_init-gradcam_cam-margin', 'split': 'test', 'attack': 'learned', 'goal': 'targeted', 'rho': 0.25, 'k': 256, 'init': 'gradcam', 'targeted_cam': 'margin', 'cam_layer': 'layer4', 'eps': 0.00784313725490196, 'steps': 20, 'mask_steps': 30, 'grad_budget': 50, 'n': 9383, 'asr': 0.05115634575486183, 'n_success': 480, 'clean_acc': 0.9383, 'seconds': 442.7960879802704}
+
+$ /usr/bin/python3 main.py --mode attack --n-images -1 --attack-batch 500 --cam-layer layer4 --attack learned --init gradcam --goal targeted --rho 0.5 --mask-steps 30 --steps 20 --targeted-cam margin --data-root data --threads 4
+learned_targeted_rho50_init-gradcam_cam-margin: 500/9383 done, running ASR 0.302
+learned_targeted_rho50_init-gradcam_cam-margin: 1000/9383 done, running ASR 0.292
+learned_targeted_rho50_init-gradcam_cam-margin: 1500/9383 done, running ASR 0.285
+learned_targeted_rho50_init-gradcam_cam-margin: 2000/9383 done, running ASR 0.271
+learned_targeted_rho50_init-gradcam_cam-margin: 2500/9383 done, running ASR 0.274
+learned_targeted_rho50_init-gradcam_cam-margin: 3000/9383 done, running ASR 0.275
+learned_targeted_rho50_init-gradcam_cam-margin: 3500/9383 done, running ASR 0.276
+learned_targeted_rho50_init-gradcam_cam-margin: 4000/9383 done, running ASR 0.275
+learned_targeted_rho50_init-gradcam_cam-margin: 4500/9383 done, running ASR 0.275
+learned_targeted_rho50_init-gradcam_cam-margin: 5000/9383 done, running ASR 0.273
+learned_targeted_rho50_init-gradcam_cam-margin: 5500/9383 done, running ASR 0.273
+learned_targeted_rho50_init-gradcam_cam-margin: 6000/9383 done, running ASR 0.274
+learned_targeted_rho50_init-gradcam_cam-margin: 6500/9383 done, running ASR 0.275
+learned_targeted_rho50_init-gradcam_cam-margin: 7000/9383 done, running ASR 0.275
+learned_targeted_rho50_init-gradcam_cam-margin: 7500/9383 done, running ASR 0.273
+learned_targeted_rho50_init-gradcam_cam-margin: 8000/9383 done, running ASR 0.275
+learned_targeted_rho50_init-gradcam_cam-margin: 8500/9383 done, running ASR 0.274
+learned_targeted_rho50_init-gradcam_cam-margin: 9000/9383 done, running ASR 0.275
+learned_targeted_rho50_init-gradcam_cam-margin: 9383/9383 done, running ASR 0.275
+{'name': 'learned_targeted_rho50_init-gradcam_cam-margin', 'split': 'test', 'attack': 'learned', 'goal': 'targeted', 'rho': 0.5, 'k': 512, 'init': 'gradcam', 'targeted_cam': 'margin', 'cam_layer': 'layer4', 'eps': 0.00784313725490196, 'steps': 20, 'mask_steps': 30, 'grad_budget': 50, 'n': 9383, 'asr': 0.2750719487667084, 'n_success': 2581, 'clean_acc': 0.9383, 'seconds': 442.4654276371002}
+
+$ /usr/bin/python3 main.py --mode tables --cam-layer layer4 --targeted-cam true --data-root data --threads 4
+| Mask | U, 25% | U, 50% | T, 25% | T, 50% |
+|---|---|---|---|---|
+| Random mask | 26.7 (2507/9383) | 67.0 (6286/9383) | 6.3 (595/9383) | 31.4 (2947/9383) |
+| Grad-CAM mask | 50.5 (4743/9383) | 82.4 (7735/9383) | 18.4 (1729/9383) | 50.8 (4770/9383) |
+| Learned, Grad-CAM init | 53.6 (5030/9383) | 84.1 (7894/9383) | 21.4 (2010/9383) | 55.6 (5217/9383) |
+| Learned, random init | 31.2 (2930/9383) | 72.0 (6760/9383) | 9.1 (851/9383) | 39.8 (3731/9383) |
+
+Targeted Grad-CAM variants (ablation):
+
+| Score for Grad-CAM | T, 25% | T, 50% |
+|---|---|---|
+| true class z_y | 18.4 (1729/9383) | 50.8 (4770/9383) |
+| target class z_t | 8.5 (794/9383) | 29.0 (2723/9383) |
+| margin z_t - z_y | 3.5 (328/9383) | 17.2 (1617/9383) |
+| learned, margin init | 5.1 (480/9383) | 27.5 (2581/9383) |
+| dense (rho = 100%), U / T | 96.7 (9073/9383) | 84.0 (7883/9383) |
+
+
+$ /usr/bin/python3 main.py --mode tables --results-dir results/tuning --cam-layer layer4 --targeted-cam true --data-root data --threads 4
+| Mask | U, 25% | U, 50% | T, 25% | T, 50% |
+|---|---|---|---|---|
+| Random mask | 24.8 (124/500) | - | - | - |
+| Grad-CAM mask | 52.0 (260/500) | - | 22.2 (111/500) | 56.2 (281/500) |
+| Learned, Grad-CAM init | - | - | - | - |
+| Learned, random init | - | - | - | - |
+
+Targeted Grad-CAM variants (ablation):
+
+| Score for Grad-CAM | T, 25% | T, 50% |
+|---|---|---|
+| true class z_y | 22.2 (111/500) | 56.2 (281/500) |
+| target class z_t | 10.0 (50/500) | 29.4 (147/500) |
+| margin z_t - z_y | 4.2 (21/500) | 17.4 (87/500) |
+| learned, margin init | - | - |
+| dense (rho = 100%), U / T | - | - |
+
+
+$ /usr/bin/python3 main.py --mode show-masks --n-images -1 --cam-layer layer4 --targeted-cam true --data-root data --threads 4
+
+$ /usr/bin/python3 main.py --mode side-by-side --rho 0.25 --cam-layer layer4 --targeted-cam true --data-root data --threads 4
