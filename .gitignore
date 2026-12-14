@@ -1,0 +1,6 @@
+__pycache__/
+*.testpred
+report/*.aux
+report/*.log
+report/*.out
+logs/
