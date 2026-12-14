@@ -1,0 +1,2 @@
+Put the trained weights here as resnet18_cifar10.pt.
+The Kaggle run saved them as sparse-attacks/checkpoints/resnet18_cifar10.pt in the notebook output.
