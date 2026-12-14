@@ -1,0 +1,158 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2.1cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{caption}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\setlist{nosep,leftmargin=1.4em}
+\captionsetup{font=small,labelfont=bf}
+\setlength{\parskip}{3pt}
+\newcommand{\Rho}{\rho}
+
+\title{\vspace{-1.2cm}EE 48012/58012 Graded Assignment 1\\[2pt]
+\large Sparse Adversarial Attacks with Grad-CAM and Learnable Masks}
+\author{STUDENT NAME \quad (Student ID: XXXXXXXX)\\
+\small Code: \url{https://github.com/USERNAME/sparse-attacks}}
+\date{}
+
+\begin{document}
+\maketitle
+\vspace{-1cm}
+
+\section{Setup}
+
+\textbf{Clean model.} I wrote ResNet-18 myself with the CIFAR stem (a $3\times3$ stride-1 first convolution and no max-pooling), so the four stages run at $32,16,8,4$ pixels. The per-channel normalisation sits inside \texttt{forward}, which means every attack works on images in $[0,1]$ and $\varepsilon$ is measured in pixel space as required. Training used SGD with Nesterov momentum 0.9, learning rate 0.1, weight decay $5\cdot10^{-4}$, batch size 128, one epoch of linear warm-up followed by cosine decay over 40 epochs, and random crop plus flip. The data were split 45k/5k/10k into train/val/test, and I kept the checkpoint with the best validation accuracy (epoch 39). Training took about a minute per epoch on a Kaggle T4 GPU. The model reaches \textbf{93.83\%} test accuracy (93.88\% on validation).
+
+\textbf{Threat model and evaluation.} I follow the sparse ($\ell_0$-type) setting of \cite{papernot,su,croce} with an extra $\ell_\infty$ bound. For an image $x$ with label $y$ the adversarial image is $x'=\mathrm{clip}_{[0,1]}(x+m\odot\delta)$. The mask $m\in\{0,1\}^{32\times32}$ is shared by the three channels, $\sum m\le k$, and $\|\delta\|_\infty\le 2/255$. The sparsity ratios $\rho=25\%$ and $50\%$ give $k=256$ and $512$. The target class is $t=(y+1)\bmod 10$. For every mask, $\delta$ is found the same way: PGD on the cross-entropy loss (pushed up for untargeted, down towards $t$ for targeted), a random start in $[-\varepsilon,\varepsilon]$, step size $0.5/255$ and 50 steps. I keep the first iterate that succeeds. Every batch passes an assertion that checks the constraints above, including that nothing changes outside the mask.
+
+Every ASR is computed over \textbf{all 9{,}383 test images the clean model classifies correctly}, and the same images are used for every configuration. With this many images the standard error of an ASR is at most about 0.5 points, so differences of 2 points or more are well beyond noise. The design choices (Grad-CAM layer, score for the targeted mask) were made on 500 images from the validation split, which the model never trained on. The test set was used only for the final numbers.
+
+For scale, the dense attack ($\rho=100\%$, every pixel allowed, same PGD) reaches \textbf{96.7\%} untargeted and \textbf{84.0\%} targeted. Everything below is measured against that ceiling.
+
+\section{Part A: Grad-CAM as a sparsity mask}
+
+\subsection{Method}
+
+\textbf{Layer.} I compute Grad-CAM~\cite{gradcam} on the output of \texttt{layer4}, which is $512\times4\times4$ in this network. It is not $1\times1$, because the CIFAR stem does not downsample. I also tried \texttt{layer3} ($8\times8$) and \texttt{layer2} ($16\times16$), expecting a finer map to give a better mask. It was the other way round (Table~\ref{tab:tuning}). On the validation images \texttt{layer2} was barely better than a random mask (26.2\% against 24.8\%), and \texttt{layer4} won clearly with 52.0\%. My explanation is that the deepest layer is the one that actually decides the class, so its map points at the object region that matters. Earlier layers respond to edges and texture all over the image, background included.
+
+\textbf{From map to mask.} For a per-image score $s$ (a logit or a difference of logits), $\alpha_k=\frac{1}{16}\sum_{ij}\partial s/\partial A^k_{ij}$ and the map is $\sum_k\alpha_kA^k$. I upsample this $4\times4$ map bilinearly to $32\times32$ and set $m$ to the top-$k$ pixels. I rank \emph{before} the ReLU. The ReLU does not change the order of the positive values, and when fewer than $k$ pixels are positive the zeros would otherwise tie, so the negative part breaks the ties instead.
+
+\textbf{Untargeted.} The score is the true-class logit $z_y$. The mask covers the pixels the network uses as evidence for $y$, which are the most promising places to destroy that evidence.
+
+\textbf{Targeted.} I expected the targeted attack to need a different map, since it has to raise $z_t$ and not only lower $z_y$. My first choice was therefore the margin $z_t-z_y$, and I also tried the target logit $z_t$. Both were worse than simply reusing the true-class map, on the validation images (Table~\ref{tab:tuning}) and on the test set (Table~\ref{tab:ablation}). Figure~\ref{fig:masks} shows why the margin fails. For a correctly classified image the margin map is negative everywhere (blue), with its most negative part on the object. Its top-$k$ is therefore the \emph{least} negative region, the border and background, and the mask is close to the complement of the useful one. The $z_t$ map has a different problem. The model sees little evidence for an unrelated target class such as ``truck'' in a ship image, so the map is weak and often lands on a corner or an edge strip (column 5). In the end the targeted attack uses the \textbf{same true-class mask} as the untargeted one. Only the loss that $\delta$ is optimised for changes.
+
+\begin{table}[t]
+\centering\small
+\caption{Design choices, made on 500 validation images (held out from training, 50 PGD steps). ASR in \%.}
+\label{tab:tuning}
+\begin{tabular}{lc@{\qquad}lcc}
+\toprule
+Grad-CAM layer (map size) & U, 25\% & Score for targeted mask & T, 25\% & T, 50\% \\
+\midrule
+\texttt{layer2} ($16\times16$) & 26.2 & true class $z_y$ & \textbf{22.2} & \textbf{56.2}\\
+\texttt{layer3} ($8\times8$) & 36.4 & target class $z_t$ & 10.0 & 29.4\\
+\texttt{layer4} ($4\times4$) & \textbf{52.0} & margin $z_t-z_y$ & 4.2 & 17.4\\
+random mask & 24.8 & & & \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.93\linewidth]{../results/figures/gradcam_masks.pdf}
+\caption{Five test images (true $\rightarrow$ target class). Columns 2--4: Grad-CAM of the true class on \texttt{layer4} and the 25\%/50\% masks built from it (white = may change). These masks are used for both attacks. Columns 5--7: Grad-CAM of the target class, the signed margin map $z_t-z_y$ before the ReLU (blue = negative), and the 25\% mask that the margin would give, which avoids the object.}
+\label{fig:masks}
+\end{figure}
+
+\subsection{Evaluation}
+
+The first two rows of Table~\ref{tab:main} are Part A. Grad-CAM and the random mask share the same PGD (50 steps, same $\varepsilon$ and step size). The random mask draws $k$ pixels uniformly per image.
+
+\begin{table}[t]
+\centering\small
+\caption{ASR (\%) on all 9{,}383 correctly classified test images, with the number of successes in brackets. U = untargeted, T = targeted to $(y+1)\bmod10$. Every row uses 50 gradient evaluations per image. Learned masks use 30 joint steps plus 20 PGD steps with the final binary mask. Dense ($\rho=100\%$): 96.7 (U) and 84.0 (T).}
+\label{tab:main}
+\begin{tabular}{lcccc}
+\toprule
+Mask & U, $\rho=25\%$ & U, $\rho=50\%$ & T, $\rho=25\%$ & T, $\rho=50\%$\\
+\midrule
+Random & 26.7 (2507) & 67.0 (6286) & 6.3 (595) & 31.4 (2947)\\
+Grad-CAM (Part A) & 50.5 (4743) & 82.4 (7735) & 18.4 (1729) & 50.8 (4770)\\
+\midrule
+Learned, Grad-CAM init (Part B) & \textbf{53.6} (5030) & \textbf{84.1} (7894) & \textbf{21.4} (2010) & \textbf{55.6} (5217)\\
+Learned, random init (Part B) & 31.2 (2930) & 72.0 (6760) & 9.1 (851) & 39.8 (3731)\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering\small
+\caption{Ablation on the test set: which score the targeted Grad-CAM mask is built from. ASR in \%.}
+\label{tab:ablation}
+\begin{tabular}{lcc}
+\toprule
+Targeted mask & T, 25\% & T, 50\% \\
+\midrule
+Grad-CAM of $z_y$ (used) & \textbf{18.4} & \textbf{50.8}\\
+Grad-CAM of $z_t$ & 8.5 & 29.0\\
+Grad-CAM of $z_t-z_y$ & 3.5 & 17.2\\
+Learned mask, initialised from the $z_t-z_y$ map & 5.1 & 27.5\\
+Random mask (for reference) & 6.3 & 31.4\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Questions}
+
+\textbf{Does Grad-CAM help compared with a random mask?} Yes, clearly, in all four settings: $+23.8$ and $+15.4$ points untargeted, $+12.1$ and $+19.4$ points targeted. At $\rho=25\%$ untargeted, the Grad-CAM mask fools the model on 4{,}743 images against 2{,}507 for random, almost twice as many. Targeted at 25\% it is close to three times as many (1{,}729 against 595). Under such a small $\varepsilon$ each pixel can only move a little, so it matters a lot that the changed pixels sit where the network actually looks. A random mask spends much of its budget on background that the last layer mostly ignores. The help depends on the map being semantic, though. With \texttt{layer2} it almost disappears.
+
+\textbf{Why the same mask for the targeted attack?} As described above, I tried to use Grad-CAM differently for the targeted case and it did not work. Lowering $z_y$ and raising $z_t$ both happen through the same deep features of the object, and those features sit in the region the true-class map marks. The margin map ranks that region \emph{last} because it is the most negative there. That is why its mask is worse than random at both budgets (3.5\% against 6.3\%, and 17.2\% against 31.4\%). The $z_t$ map is better than the margin but still loses to random at 50\% (29.0\% against 31.4\%). The direction towards $t$ is already handled by the PGD loss. The mask only has to say where the perturbation can act, and the true-class map answers that best.
+
+\textbf{From 25\% to 50\%.} Doubling $k$ helps a lot. Untargeted Grad-CAM goes from 50.5\% to 82.4\%, and targeted from 18.4\% to 50.8\%, almost three times. The targeted attack gains more because it needs a larger change in the logits, so at 25\% most images are simply out of reach. In absolute points, Grad-CAM's lead over random shrinks for untargeted (24 then 15) and grows for targeted (12 then 19). As a ratio it shrinks in both cases, because a random half of the image usually covers a good part of the object anyway (random untargeted already reaches 67\% at 50\%). Untargeted at 50\% is also getting close to the dense ceiling of 96.7\%, so there is less room left to gain.
+
+\section{Part B: learnable mask}
+
+\subsection{Method}
+
+For each image I learn a real score $s_{ij}$ per pixel together with $\delta$, using a straight-through top-$k$~\cite{bengio}:
+\[
+m_{\text{hard}}=\mathrm{top}\text{-}k(s),\qquad m_{\text{soft}}=\sigma\!\big((s-s_{(k)})/\tau\big),\qquad m=m_{\text{hard}}+m_{\text{soft}}-\mathrm{sg}(m_{\text{soft}}),
+\]
+where $s_{(k)}$ is the $k$-th largest score and $\mathrm{sg}$ stops the gradient. In the forward pass $m$ \emph{is} the binary top-$k$ mask, so the budget holds at every step and no penalty term is needed. In the backward pass the gradient reaches $s$ through the sigmoid. The temperature $\tau$ is annealed geometrically from 1 to 0.05. Early on, many pixels get a gradient and can enter or leave the mask. At the end, only pixels near the top-$k$ boundary still move. I standardise $s$ at the start and update it with Adam (lr 0.1, maximising the attack loss). $\delta$ takes signed steps of $0.5/255$ using $\partial\mathcal{L}/\partial x'$ on \emph{all} pixels, not only the masked ones. That way a pixel that enters the mask already carries a useful perturbation instead of a random one. Once an image is fooled, its $s$ and $\delta$ are frozen.
+
+\textbf{Final binary mask.} After 30 joint steps the final mask is $\mathrm{top}\text{-}k(s)$, which is binary with exactly $k$ pixels. I then run 20 steps of the Part A PGD with this mask fixed, starting from the learned $\delta$. The ASR is computed only from this stage, so it uses the binary mask and never the soft one. The total is 30 + 20 = 50 gradient evaluations, the same as Part A, so the comparison does not favour the learned mask with extra compute. The initialisation is either the Grad-CAM map of Part A or uniform noise. Everything else is identical, and I fixed these settings before the final runs instead of tuning them on the test set.
+
+\subsection{Evaluation and questions}
+
+The last two rows of Table~\ref{tab:main} are Part B, and Figure~\ref{fig:sbs} shows the masks for three images.
+
+\textbf{Does the learned mask beat Grad-CAM?} Yes, by a small but clear margin. With Grad-CAM initialisation it is better in all four settings: $+3.1$, $+1.7$, $+3.0$ and $+4.8$ points, which is 3 to 7 standard errors each, at the same compute. The gain is largest for targeted at 50\%. The learned mask does not move far from where it starts. On the saved samples it keeps 88--95\% of the Grad-CAM pixels for the untargeted attack and 78--86\% for the targeted one. It mainly trims the border of the blob, opens holes in it and adds scattered pixels outside it (Figure~\ref{fig:sbs}). So it works as a local refinement of Grad-CAM, not as a different kind of mask. It also changes the mask more for the targeted attack, which makes sense: the Grad-CAM mask was built for $z_y$, and the gradient can move a few pixels towards where they help $z_t$. In Figure~\ref{fig:sbs} only the second ship is fooled, and only by the untargeted attacks, where all three masks succeed. The other two images resist every mask at 25\%.
+
+\textbf{Does the Grad-CAM initialisation help?} Yes, a lot. Started from noise, the learned mask reaches 31.2/72.0 (U) and 9.1/39.8 (T). That is 3 to 8 points better than a fixed random mask, but 12 to 22 points below the same method started from Grad-CAM, and it is below even the fixed Grad-CAM mask in every setting. In Figure~\ref{fig:sbs} the random-init masks still look like noise after 30 steps. The top-$k$ problem has many local optima, and with a budget of 30 steps the scores only re-order pixels near the threshold. The gradient tells each pixel whether it should be in or out right now, but it cannot move the mask as a whole onto the object. Grad-CAM supplies exactly that global information. The initialisation also has to be the right one. Started from the margin map, the learned mask gets 5.1/27.5 targeted. That improves on its own bad start (3.5/17.2) but stays below even a random mask (6.3/31.4), so learning cannot repair a wrong start (Table~\ref{tab:ablation}).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.97\linewidth]{../results/figures/learned_vs_gradcam.pdf}
+\caption{Grad-CAM mask (Part A) and learned masks (Part B) side by side, $\rho=25\%$, for the first three test images in the evaluation set. The label above each mask says whether that attack fooled the model.}
+\label{fig:sbs}
+\end{figure}
+
+\section{Summary}
+
+With $\varepsilon=2/255$, a sparse attack is much weaker than a dense one, and where the pixels are matters as much as how many there are. A Grad-CAM mask from the last block raises the ASR by 12--24 points over a random mask. Learning the mask on top of it adds another 2--5 points at the same compute, but only when it starts from Grad-CAM. Started from noise it stays close to random. The most useful negative result was that the ``obvious'' targeted map, the margin $z_t-z_y$, is worse than random, and the reason is visible in Figure~\ref{fig:masks}. All numbers use one fixed PGD budget of 50 steps. A longer attack would raise every row, so the gaps above are for equal and fairly small compute. The README gives the command for every table and figure, and the Kaggle notebook in the repository reproduces the whole run.
+
+\small
+\begin{thebibliography}{9}\setlength{\itemsep}{0pt}
+\bibitem{papernot} N.~Papernot et al. The limitations of deep learning in adversarial settings. EuroS\&P, 2016.
+\bibitem{su} J.~Su, D.~V.~Vargas, K.~Sakurai. One pixel attack for fooling deep neural networks. IEEE TEVC, 2019.
+\bibitem{croce} F.~Croce, M.~Hein. Sparse and imperceivable adversarial attacks. ICCV, 2019.
+\bibitem{gradcam} R.~R.~Selvaraju et al. Grad-CAM: Visual explanations from deep networks via gradient-based localization. ICCV, 2017.
+\bibitem{bengio} Y.~Bengio, N.~L\'eonard, A.~Courville. Estimating or propagating gradients through stochastic neurons for conditional computation. arXiv:1308.3432, 2013.
+\end{thebibliography}
+
+
+\end{document}
